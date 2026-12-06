@@ -9,9 +9,13 @@ Radio italiane in streaming per **Android TV / box TV**, **telefono** e **Androi
 
 ## Schermate
 
-| Radio per genere | Preferiti | Impostazioni | Equalizzatore |
-|:---:|:---:|:---:|:---:|
-| <img src="screenshots/radio.png" width="200"> | <img src="screenshots/preferiti.png" width="200"> | <img src="screenshots/impostazioni.png" width="200"> | <img src="screenshots/equalizzatore.png" width="200"> |
+| In onda | Radio per genere | Preferiti | Impostazioni | Equalizzatore |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="screenshots/in-onda.png" width="170"> | <img src="screenshots/radio.png" width="170"> | <img src="screenshots/preferiti.png" width="170"> | <img src="screenshots/impostazioni.png" width="170"> | <img src="screenshots/equalizzatore.png" width="170"> |
+
+### Video
+
+▶ **[Guarda Radio Disco in funzione (20 secondi)](screenshots/radio-disco.mp4)**: radio in onda, VU meter, casse che si muovono con la musica ed equalizzatore.
 
 ## Installazione
 
