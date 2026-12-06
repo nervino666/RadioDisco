@@ -16,12 +16,13 @@ Radio italiane in streaming per **Android TV / box TV**, **telefono** e **Androi
 
 L'app controlla da sola, una volta al giorno, se qui c'è una versione nuova (oppure da ⚙ → *Controlla aggiornamenti dell'app*): la scarica e chiede di installarla.
 
+## Note legali
+
+- Radio Disco è un'app gratuita e non commerciale. Viene fornita **"così com'è", senza alcuna garanzia**: l'autore non risponde di danni o malfunzionamenti (vedi [LICENSE](LICENSE)).
+- L'app non trasmette né registra le radio: apre gli indirizzi pubblici degli stream indicati da [Radio Browser](https://www.radio-browser.info).
+- Nomi, marchi e loghi delle radio appartengono ai rispettivi proprietari. Radio Disco **non è affiliata** alle stazioni né approvata da esse. Se sei il titolare di un marchio e vuoi che venga tolto, apri una segnalazione in [Issues](https://github.com/nervino666/RadioDisco/issues).
+- L'app non raccoglie dati personali.
+
 ---
 
-Autore: **Nervino666** · Licenza: **Apache 2.0**
-
-
-<img width="900" height="300" alt="radio disco TV" src="https://github.com/user-attachments/assets/02af7b5a-0038-431a-9698-3dc39a34d97c" />
-<img width="427" height="900" alt="Radio disco Cell" src="https://github.com/user-attachments/assets/3ade38d2-8873-4c62-b210-7e5705b7c4de" />
-<img width="427" height="900" alt="Radio disco Cell1" src="https://github.com/user-attachments/assets/47e3d0ae-f5ff-4c5f-a3f0-6bde698fc0e0" />
-
+Autore: **Nervino666** · Licenza: **[Apache 2.0](LICENSE)**
