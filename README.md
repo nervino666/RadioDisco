@@ -15,7 +15,11 @@ Radio italiane in streaming per **Android TV / box TV**, **telefono** e **Androi
 
 ### Video
 
-▶ **[Guarda Radio Disco in funzione (20 secondi)](screenshots/radio-disco.mp4)**: radio in onda, VU meter, casse che si muovono con la musica ed equalizzatore.
+Radio in onda, VU meter, casse che si muovono con la musica ed equalizzatore (20 secondi):
+
+<img src="screenshots/radio-disco.gif" width="320" alt="Radio Disco in funzione">
+
+[Scarica il video originale (MP4, 19 MB)](https://github.com/nervino666/RadioDisco/raw/main/screenshots/radio-disco.mp4)
 
 ## Installazione
 
