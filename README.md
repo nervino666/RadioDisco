@@ -7,6 +7,12 @@ Radio italiane in streaming per **Android TV / box TV**, **telefono** e **Androi
 - Musica da chiavetta USB / micro SD
 - Comandi dal telecomando del box e da Android Auto
 
+## Schermate
+
+| Radio per genere | Preferiti | Impostazioni | Equalizzatore |
+|:---:|:---:|:---:|:---:|
+| <img src="screenshots/radio.png" width="200"> | <img src="screenshots/preferiti.png" width="200"> | <img src="screenshots/impostazioni.png" width="200"> | <img src="screenshots/equalizzatore.png" width="200"> |
+
 ## Installazione
 
 1. Scarica `RadioDisco-x.xx.apk` dall'ultima versione in **[Releases](https://github.com/nervino666/RadioDisco/releases/latest)**.
