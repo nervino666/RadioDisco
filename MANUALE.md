@@ -187,7 +187,7 @@ Con il telecomando: **◀ ▶** cambi banda, **▲ ▼** alzi o abbassi il livel
 | 📂 | **A fine cartella** | Ricomincia la cartella, passa alla successiva o si ferma. |
 | 🔄 | **Aggiorna adesso tutte le radio** | Riscarica subito tutti i generi da Radio Browser. |
 | ⏱ | **Aggiornamento automatico** | Ogni quanto riscaricare le radio (da ogni ora a mai). |
-| 🌙 | **Musica a schermo spento** | *Solo telefono*: la radio continua anche con lo schermo spento. |
+| 🌙 | **Musica a schermo spento** | *Solo telefono*. **Sì**: la radio continua anche a telefono bloccato o dalla Home (compare una notifica «In onda»). **No**: bloccando il telefono o andando alla Home la radio si ferma. In auto con Android Auto continua sempre. |
 | 📖 | **Manuale d'uso** | Apre questo manuale dentro l'app (▲ ▼ scorrono, Indietro chiude). |
 | 📊 | **Download da GitHub** | Quante volte Radio Disco è stata scaricata da GitHub (tutte le versioni, aggiornamenti compresi). È un dato pubblico di GitHub: l'app non manda niente. Toccandola si aggiorna subito. |
 | 🆙 | **Controlla aggiornamenti dell'app** | Cerca subito una nuova versione di Radio Disco. |
@@ -220,7 +220,7 @@ Con il telecomando: **◀ ▶** cambi banda, **▲ ▼** alzi o abbassi il livel
 - 🔄 **Telefono in orizzontale**:
   - con una radio in onda vedi solo **la radio che suona, le casse e gli effetti luce**, a tutto schermo (per cambiare radio rimetti il telefono in verticale, o fermala con ■);
   - senza radio in onda vedi **le stazioni**.
-- Con **🌙 Musica a schermo spento** la radio continua anche dalla Home o a schermo spento (compare una notifica).
+- **🌙 Musica a schermo spento** (⚙ Impostazioni): con **sì** la radio continua anche a telefono bloccato o dalla Home (compare una notifica); con **no** si ferma quando blocchi il telefono.
 - Lo **sfondo personale** si sceglie dalle foto del telefono e si può ritagliare con le dita.
 
 ---
