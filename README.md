@@ -1,5 +1,8 @@
 # Radio Disco
 
+[![Download](https://img.shields.io/github/downloads/nervino666/RadioDisco/total?label=Download&color=orange)](https://github.com/nervino666/RadioDisco/releases)
+[![Ultima versione](https://img.shields.io/github/v/release/nervino666/RadioDisco?label=Versione)](https://github.com/nervino666/RadioDisco/releases/latest)
+
 Radio italiane in streaming per **Android TV / box TV**, **telefono** e **Android Auto**.
 
 - Radio divise per genere (Nazionali, Sardegna, Dance, House ed Elettronica, Rock, Anni 80, …), prese dall'elenco pubblico [Radio Browser](https://www.radio-browser.info)
