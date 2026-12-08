@@ -84,18 +84,28 @@ Radio Disco ti fa ascoltare le radio italiane in streaming su **box TV Android**
 
 Premi **🎶 Generi**: si apre l'elenco al centro dello schermo. In cima, evidenziati, ci sono **Nazionali** e **Regioni**; sotto, gli altri generi in ordine alfabetico.
 
-| Icona | Genere | | Icona | Genere |
-|:---:|---|---|:---:|---|
-| 📻 | **Nazionali** (le più ascoltate) | | 🎛 | House ed Elettronica |
-| 📍 | **Regioni** | | 🎷 | Jazz, Soul e Blues |
-| 🌼 | Anni 60 e 70 | | 🌴 | Latino e World |
-| 🕺 | Anni 80 | | 🍸 | Lounge e Chill |
-| 💿 | Anni 90 | | 🎤 | Musica italiana |
-| 📀 | Anni 2000 | | 📰 | Notizie e Sport |
-| 🎻 | Classica | | 🎙 | Oldies e Classici |
-| 💃 | Dance | | 🌟 | Pop e Hit |
-| 🎺 | Funk e R&B | | 🎸 | Rock |
-| 🎧 | Hip Hop e Rap | | 🛼 | Rock'n'Roll (radio di tutto il mondo) |
+| Icona | Genere |
+|:---:|---|
+| 📻 | **Nazionali** (le più ascoltate) |
+| 📍 | **Regioni** |
+| 🌼 | Anni 60 e 70 |
+| 🕺 | Anni 80 |
+| 💿 | Anni 90 |
+| 📀 | Anni 2000 |
+| 🎻 | Classica |
+| 💃 | Dance |
+| 🎺 | Funk e R&B |
+| 🎧 | Hip Hop e Rap |
+| 🎛 | House ed Elettronica |
+| 🎷 | Jazz, Soul e Blues |
+| 🌴 | Latino e World |
+| 🍸 | Lounge e Chill |
+| 🎤 | Musica italiana |
+| 📰 | Notizie e Sport |
+| 🎙 | Oldies e Classici |
+| 🌟 | Pop e Hit |
+| 🎸 | Rock |
+| 🛼 | Rock'n'Roll (radio di tutto il mondo) |
 
 Ogni genere mostra fino a **60 radio**, le più votate, in **ordine alfabetico**. Le radio arrivano dall'elenco pubblico [Radio Browser](https://www.radio-browser.info) e si aggiornano da sole.
 
@@ -107,18 +117,28 @@ Ogni genere mostra fino a **60 radio**, le più votate, in **ordine alfabetico**
 
 Scegli **🎶 Generi → 📍 Regioni**: compare l'elenco delle 20 regioni con quante radio ha ognuna. Scegline una per vedere le sue radio.
 
-| Icona | Regione | | Icona | Regione |
-|:---:|---|---|:---:|---|
-| 🐻 | Abruzzo | | 🌾 | Molise |
-| 🏘️ | Basilicata | | 🍫 | Piemonte |
-| 🌶️ | Calabria | | 🫒 | Puglia |
-| 🍕 | Campania | | 🎭 | Sardegna (maschera dei Mamuthones) |
-| 🧀 | Emilia-Romagna | | 🌋 | Sicilia |
-| 🍇 | Friuli-Venezia Giulia | | 🍷 | Toscana |
-| 🏛️ | Lazio | | 🍎 | Trentino-Alto Adige |
-| ⚓ | Liguria | | 🕊️ | Umbria |
-| 🏙️ | Lombardia | | 🏔️ | Valle d'Aosta |
-| 🌊 | Marche | | 🛶 | Veneto |
+| Icona | Regione |
+|:---:|---|
+| 🐻 | Abruzzo |
+| 🏘️ | Basilicata |
+| 🌶️ | Calabria |
+| 🍕 | Campania |
+| 🧀 | Emilia-Romagna |
+| 🍇 | Friuli-Venezia Giulia |
+| 🏛️ | Lazio |
+| ⚓ | Liguria |
+| 🏙️ | Lombardia |
+| 🌊 | Marche |
+| 🌾 | Molise |
+| 🍫 | Piemonte |
+| 🫒 | Puglia |
+| 🎭 | Sardegna (maschera dei Mamuthones) |
+| 🌋 | Sicilia |
+| 🍷 | Toscana |
+| 🍎 | Trentino-Alto Adige |
+| 🕊️ | Umbria |
+| 🏔️ | Valle d'Aosta |
+| 🛶 | Veneto |
 
 La regione di una radio si ricava da quella indicata su Radio Browser, dalla città o dal nome della radio. Le radio senza nessuna indicazione non compaiono nelle regioni, ma le trovi nei generi e con la ricerca.
 
@@ -250,13 +270,23 @@ Se una radio non risponde, l'app passa da sola alla successiva.
 
 ## 15. 🛠 Problemi frequenti
 
-| Problema | Soluzione |
-|---|---|
-| 🔴 La radio è **offline** o compare **«Impossibile ascoltare»** | La radio in quel momento non trasmette: riprova più tardi o scegline un'altra. |
-| 🔍 Non trovo una radio in un genere | Usa la **ricerca 🔍**: alcune radio su Radio Browser non hanno genere o regione. |
-| 📥 L'aggiornamento si scarica ma non si installa | Impostazioni di Android → App → Radio Disco → **Installa app sconosciute** → attiva, poi ripeti *Controlla aggiornamenti*. |
-| 🚗 Android Auto non mostra Radio Disco | Nelle impostazioni di Android Auto attiva le app di origini sconosciute (opzioni sviluppatore). |
-| 💾 La chiavetta non compare | Controlla che contenga file musicali (MP3, ecc.) e concedi il permesso di accesso alla musica quando l'app lo chiede. |
+### 🔴 La radio è offline o compare «Impossibile ascoltare»
+La radio in quel momento non trasmette: riprova più tardi o scegline un'altra.
+
+### 🔍 Non trovo una radio in un genere
+Usa la **ricerca 🔍**: alcune radio su Radio Browser non hanno genere o regione.
+
+### 📥 L'aggiornamento si scarica ma non si installa
+Impostazioni di Android → App → Radio Disco → **Installa app sconosciute** → attiva, poi ripeti ⚙ → *🆙 Controlla aggiornamenti dell'app*.
+
+### 🌙 La radio continua (o si ferma) quando blocco il telefono
+Dipende da ⚙ → **🌙 Musica a schermo spento**: con **sì** continua, con **no** si ferma.
+
+### 🚗 Android Auto non mostra Radio Disco
+Nelle impostazioni di Android Auto attiva le app di origini sconosciute (opzioni sviluppatore).
+
+### 💾 La chiavetta non compare
+Controlla che contenga file musicali (MP3, ecc.) e concedi il permesso di accesso alla musica quando l'app lo chiede.
 
 ---
 
