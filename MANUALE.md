@@ -189,6 +189,7 @@ Con il telecomando: **◀ ▶** cambi banda, **▲ ▼** alzi o abbassi il livel
 | ⏱ | **Aggiornamento automatico** | Ogni quanto riscaricare le radio (da ogni ora a mai). |
 | 🌙 | **Musica a schermo spento** | *Solo telefono*: la radio continua anche con lo schermo spento. |
 | 📖 | **Manuale d'uso** | Apre questo manuale dentro l'app (▲ ▼ scorrono, Indietro chiude). |
+| 📊 | **Download da GitHub** | Quante volte Radio Disco è stata scaricata da GitHub (tutte le versioni, aggiornamenti compresi). È un dato pubblico di GitHub: l'app non manda niente. Toccandola si aggiorna subito. |
 | 🆙 | **Controlla aggiornamenti dell'app** | Cerca subito una nuova versione di Radio Disco. |
 | 👤 | **Autore** | Nervino666. |
 | 📜 | **Licenza** | Apache 2.0. |
@@ -216,7 +217,9 @@ Con il telecomando: **◀ ▶** cambi banda, **▲ ▼** alzi o abbassi il livel
 
 - I pulsanti sono in una riga sotto il titolo: 🎶 ⭐ 🔍 🎚 💾 ⚙ ✕; sotto la griglia ■ 🔇 🔉 🔊.
 - Tocca una radio per accenderla, **tieni premuto** per i Preferiti.
-- 🔄 **Telefono in orizzontale**: casse ed effetti luce si nascondono, così resta spazio per le radio. Rimettendo il telefono in verticale ricompaiono.
+- 🔄 **Telefono in orizzontale**:
+  - con una radio in onda vedi solo **la radio che suona, le casse e gli effetti luce**, a tutto schermo (per cambiare radio rimetti il telefono in verticale, o fermala con ■);
+  - senza radio in onda vedi **le stazioni**.
 - Con **🌙 Musica a schermo spento** la radio continua anche dalla Home o a schermo spento (compare una notifica).
 - Lo **sfondo personale** si sceglie dalle foto del telefono e si può ritagliare con le dita.
 
