@@ -76,7 +76,7 @@ Radio Disco ti fa ascoltare le radio italiane in streaming su **box TV Android**
 | 💿 **Radio in onda** | Il suo logo diventa un **disco che gira**. |
 | 📊 **VU meter** | Accanto al nome della radio in onda: si muove con la musica. |
 | 🔴 **Offline** | La radio in quel momento non risponde: riprova più tardi o scegline un'altra. |
-| ⏱ **Ritorno automatico** | Se stai sfogliando un altro genere mentre suona una radio e per **20 secondi** non tocchi niente, l'app torna al genere (e alla regione) della radio in onda, con il cursore sopra. |
+| ⏱ **Ritorno automatico** | Mentre suona una radio, se usi un pulsante in alto (🎶 Generi, ⭐ Preferiti, 🔍 Cerca, 🎚 Equalizzatore, 💾 Chiavetta, ⚙ Impostazioni) e poi per **10 secondi** non tocchi niente, l'app chiude la finestra aperta e torna alla pagina della radio in onda (genere, regione, Preferiti o ricerca), con il cursore sopra. Ogni tasto o tocco fa ripartire i 10 secondi. Il 📖 manuale invece resta aperto finché lo chiudi. |
 
 ---
 
@@ -188,6 +188,7 @@ Con il telecomando: **◀ ▶** cambi banda, **▲ ▼** alzi o abbassi il livel
 | 🔄 | **Aggiorna adesso tutte le radio** | Riscarica subito tutti i generi da Radio Browser. |
 | ⏱ | **Aggiornamento automatico** | Ogni quanto riscaricare le radio (da ogni ora a mai). |
 | 🌙 | **Musica a schermo spento** | *Solo telefono*: la radio continua anche con lo schermo spento. |
+| 📖 | **Manuale d'uso** | Apre questo manuale dentro l'app (▲ ▼ scorrono, Indietro chiude). |
 | 🆙 | **Controlla aggiornamenti dell'app** | Cerca subito una nuova versione di Radio Disco. |
 | 👤 | **Autore** | Nervino666. |
 | 📜 | **Licenza** | Apache 2.0. |
@@ -215,6 +216,7 @@ Con il telecomando: **◀ ▶** cambi banda, **▲ ▼** alzi o abbassi il livel
 
 - I pulsanti sono in una riga sotto il titolo: 🎶 ⭐ 🔍 🎚 💾 ⚙ ✕; sotto la griglia ■ 🔇 🔉 🔊.
 - Tocca una radio per accenderla, **tieni premuto** per i Preferiti.
+- 🔄 **Telefono in orizzontale**: casse ed effetti luce si nascondono, così resta spazio per le radio. Rimettendo il telefono in verticale ricompaiono.
 - Con **🌙 Musica a schermo spento** la radio continua anche dalla Home o a schermo spento (compare una notifica).
 - Lo **sfondo personale** si sceglie dalle foto del telefono e si può ritagliare con le dita.
 
