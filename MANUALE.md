@@ -95,7 +95,7 @@ Premi **🎶 Generi**: si apre l'elenco al centro dello schermo. In cima, eviden
 | 🎻 | Classica | | 🎙 | Oldies e Classici |
 | 💃 | Dance | | 🌟 | Pop e Hit |
 | 🎺 | Funk e R&B | | 🎸 | Rock |
-| 🎧 | Hip Hop e Rap | | | |
+| 🎧 | Hip Hop e Rap | | 🛼 | Rock'n'Roll (radio di tutto il mondo) |
 
 Ogni genere mostra fino a **60 radio**, le più votate, in **ordine alfabetico**. Le radio arrivano dall'elenco pubblico [Radio Browser](https://www.radio-browser.info) e si aggiornano da sole.
 
