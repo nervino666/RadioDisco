@@ -7,6 +7,10 @@ Radio italiane in streaming per **Android TV / box TV**, **telefono** e **Androi
 - Musica da chiavetta USB / micro SD
 - Comandi dal telecomando del box e da Android Auto
 
+## 📖 [Manuale d'uso](MANUALE.md)
+
+Tutti i pulsanti, i generi, le regioni, le impostazioni, il telecomando e Android Auto, spiegati con le icone.
+
 ## Schermate
 
 | In onda | Radio per genere | Preferiti | Impostazioni | Equalizzatore |
