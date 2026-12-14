@@ -266,6 +266,10 @@ Mentre suona una radio:
 
 Se una radio non risponde, l'app passa da sola alla successiva.
 
+🔁 **Ultima radio:** al prossimo avvio in auto compare l'ultima radio ascoltata (anche sul telefono): premi **▶ Play** per riascoltarla. ⏮ ⏭ continuano dall'elenco da cui l'avevi scelta.
+
+⭐ **Preferiti:** quelli aggiunti in auto compaiono subito anche sul telefono e viceversa.
+
 ---
 
 ## 15. 🛠 Problemi frequenti
