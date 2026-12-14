@@ -55,8 +55,8 @@ Radio Disco ti fa ascoltare le radio italiane in streaming su **box TV Android**
 |:---:|---|---|
 | ■ | **Stop** | Ferma la radio (compare solo mentre suona). |
 | 🔇 | **Muto** | Toglie e rimette l'audio. |
-| 🔉 | **Volume −** | Abbassa il volume (compare «Vol xx%»). |
-| 🔊 | **Volume +** | Alza il volume. |
+| 🔉 | **Volume −** | Abbassa il volume (compare «Vol xx%»). Sul **box TV** regola il volume della sola radio, a passi del 10%, perché il volume generale lo regola il televisore. |
+| 🔊 | **Volume +** | Alza il volume (sul box TV quello della radio). |
 | 🎶 | **Generi** | Apre l'elenco dei generi e delle regioni. |
 | ⭐ | **Preferiti** | Le tue radio preferite. |
 | 🔍 | **Cerca** | Cerca una radio per nome. |
@@ -227,7 +227,7 @@ Con il telecomando: **◀ ▶** cambi banda, **▲ ▼** alzi o abbassi il livel
 | **Canale +** / **Pagina su** | Salta ai pulsanti in alto. |
 | **Canale −** / **Pagina giù** | Porta il cursore sulla radio in onda. |
 | **Menu ☰** | Apre le Impostazioni. |
-| **Volume + / − / Muto** | Volume dell'app (compare «Vol xx%»). |
+| **Volume + / − / Muto** | Regolano il **televisore**, come nelle altre app. Per il volume della sola radio usa 🔉 🔊 sullo schermo. |
 
 > 💡 Quando torni alla griglia dai pulsanti in alto, il cursore va direttamente sulla radio in onda.
 
