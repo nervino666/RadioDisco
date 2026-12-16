@@ -5,7 +5,7 @@
 
 Radio italiane in streaming per **Android TV / box TV**, **telefono** e **Android Auto**.
 
-- Radio divise per genere (Nazionali, Sardegna, Dance, House ed Elettronica, Rock, Anni 80, …), prese dall'elenco pubblico [Radio Browser](https://www.radio-browser.info)
+- Radio divise per genere (Nazionali, Regioni, Dance, House ed Elettronica, Rock, Rock'n'Roll, Anni 80, …), prese dall'elenco pubblico [Radio Browser](https://www.radio-browser.info)
 - Preferiti ⭐, ricerca 🔍, equalizzatore, effetti luce e VU meter
 - Musica da chiavetta USB / micro SD
 - Comandi dal telecomando del box e da Android Auto
@@ -43,6 +43,13 @@ L'app controlla da sola, una volta al giorno, se qui c'è una versione nuova (op
 - L'app non trasmette né registra le radio: apre gli indirizzi pubblici degli stream indicati da [Radio Browser](https://www.radio-browser.info).
 - Nomi, marchi e loghi delle radio appartengono ai rispettivi proprietari. Radio Disco **non è affiliata** alle stazioni né approvata da esse. Se sei il titolare di un marchio e vuoi che venga tolto, apri una segnalazione in [Issues](https://github.com/nervino666/RadioDisco/issues).
 - L'app non raccoglie dati personali.
+
+## Contributor
+
+| | Chi | Cosa ha fatto |
+|:---:|---|---|
+| 🎧 | **[Nervino666](https://github.com/nervino666)** | Idea, progetto, scelte e prove su box TV, telefono e Android Auto |
+| 🤖 | **Claude** ([Anthropic](https://www.anthropic.com)) | Scrittura del codice, del manuale e delle pagine, con Claude Code |
 
 ---
 
