@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Maschera dei Mamuthones (Mamoiada, Sardegna): maschera di legno scuro, vello di pecora nero,
+     fazzoletto marrone sulla testa e campanaccio sotto. Icona della regione Sardegna. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Vello di pecora intorno al viso -->
+    <path android:fillColor="#3E3128"
+        android:pathData="M1,8a3,3 0 1,0 6,0a3,3 0 1,0 -6,0
+            M0.5,13a3,3 0 1,0 6,0a3,3 0 1,0 -6,0
+            M1.5,18a3,3 0 1,0 6,0a3,3 0 1,0 -6,0
+            M17,8a3,3 0 1,0 6,0a3,3 0 1,0 -6,0
+            M17.5,13a3,3 0 1,0 6,0a3,3 0 1,0 -6,0
+            M16.5,18a3,3 0 1,0 6,0a3,3 0 1,0 -6,0
+            M5,20.5a3,3 0 1,0 6,0a3,3 0 1,0 -6,0
+            M13,20.5a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+    <path android:fillColor="#5A483A"
+        android:pathData="M2.5,9a1.6,1.6 0 1,0 3.2,0a1.6,1.6 0 1,0 -3.2,0
+            M18.3,9a1.6,1.6 0 1,0 3.2,0a1.6,1.6 0 1,0 -3.2,0
+            M2.2,16.5a1.4,1.4 0 1,0 2.8,0a1.4,1.4 0 1,0 -2.8,0
+            M19,16.5a1.4,1.4 0 1,0 2.8,0a1.4,1.4 0 1,0 -2.8,0" />
+    <!-- Fazzoletto sulla testa -->
+    <path android:fillColor="#7A5233"
+        android:pathData="M4.5,9.5Q12,-1.5 19.5,9.5L17.6,10.2Q12,3.2 6.4,10.2Z" />
+    <!-- Maschera di legno -->
+    <path android:fillColor="#2A1F17"
+        android:strokeColor="#6B5442"
+        android:strokeWidth="0.5"
+        android:pathData="M6.2,13a5.8,7.4 0 1,0 11.6,0a5.8,7.4 0 1,0 -11.6,0Z" />
+    <!-- Sopracciglia e naso -->
+    <path android:fillColor="#4A3828"
+        android:pathData="M7.6,10.2L11.4,10.6L11.6,11.4L7.8,11.1Z M16.4,10.2L12.6,10.6L12.4,11.4L16.2,11.1Z
+            M12,10.8L10.6,16.2Q12,17 13.4,16.2Z" />
+    <!-- Occhi -->
+    <path android:fillColor="#000000"
+        android:pathData="M8.3,12.6a1.4,0.9 0 1,0 2.8,0a1.4,0.9 0 1,0 -2.8,0
+            M12.9,12.6a1.4,0.9 0 1,0 2.8,0a1.4,0.9 0 1,0 -2.8,0" />
+    <!-- Bocca -->
+    <path android:strokeColor="#000000"
+        android:strokeWidth="0.7"
+        android:strokeLineCap="round"
+        android:pathData="M10.2,18.2Q12,19.1 13.8,18.2" />
+    <!-- Campanaccio -->
+    <path android:fillColor="#C9A227"
+        android:strokeColor="#7A6014"
+        android:strokeWidth="0.3"
+        android:pathData="M10.4,21.2L13.6,21.2L14.2,23.6L9.8,23.6Z" />
+</vector>
