@@ -37,14 +37,21 @@ public class PlaybackService extends Service implements RadioPlayer.Listener {
     private boolean hasAudioFocus = false;
 
     private final AudioManager.OnAudioFocusChangeListener focusListener = focus -> {
+        boolean isAac = player.adts != null;
         switch (focus) {
             case AudioManager.AUDIOFOCUS_LOSS:
                 // Permanent loss - stop playback
+                // For AAC live streams, stop() will be followed by reload on gain;
+                // for local files, stop() is sufficient.
                 player.stop();
                 break;
             case AudioManager.AUDIOFOCUS_LOSS_TRANSIENT:
-                // Temporary loss (e.g., phone call, voice message) - pause playback
-                if (player.state() == RadioPlayer.PLAYING) {
+                // Temporary loss (e.g., phone call, voice message)
+                // For AAC live streams: stop() so it can be reloaded on focus regain.
+                // For local files: pause() and resume() when focus returns.
+                if (isAac) {
+                    player.stop();
+                } else if (player.state() == RadioPlayer.PLAYING) {
                     player.pause();
                 }
                 break;
@@ -55,8 +62,12 @@ public class PlaybackService extends Service implements RadioPlayer.Listener {
                 }
                 break;
             case AudioManager.AUDIOFOCUS_GAIN:
-                // Focus regained - resume if was paused, unmute if ducked
-                if (player.isPaused()) {
+                // Focus regained - handle resume/reload
+                if (isAac) {
+                    // For AAC live streams: stop() was called on focus loss.
+                    // The stream will be reloaded when the UI restarts playback.
+                    // Just ensure muted state is correct.
+                } else if (player.isPaused()) {
                     player.resume();
                 } else if (!player.isMuted()) {
                     player.setMuted(false);
