@@ -292,6 +292,15 @@ Nelle impostazioni di Android Auto attiva le app di origini sconosciute (opzioni
 ### 💾 La chiavetta non compare
 Controlla che contenga file musicali (MP3, ecc.) e concedi il permesso di accesso alla musica quando l'app lo chiede.
 
+### 🔇 La radio si mette in pausa da sola (chiamate, YouTube, messaggi vocali, navigatore)
+Su **telefono**, **Android Auto** e **box TV**, Radio Disco ora reagisce all'audio focus di Android:
+- Se arrivano una **chiamata**, un **messaggio vocale** (WhatsApp, Telegram…), l'assistente vocale o il **navigatore** parla, la radio si mette in **pausa** (non si ferma: resta in memoria dov'era).
+- Se apri **YouTube** o un'altra app audio, la radio va in pausa.
+- Quando l'interruzione finisce (chiudi la chiamata, finisce il messaggio vocale, chiudi YouTube), la radio **riprende da sola** esattamente da dove era.
+- Sugli **stream live** (la maggior parte delle radio) la ripresa ricarica lo stream (è normale: il live non si può "pausare" sul server). Sui **file locali** (chiavetta USB, micro SD) la ripresa è istantanea dallo stesso punto.
+
+> 💡 Non serve premere Play: Radio Disco torna in onda automaticamente appena torna l'audio focus.
+
 ---
 
 Autore: **Nervino666** · Licenza: **[Apache 2.0](LICENSE)** · Le radio provengono da [Radio Browser](https://www.radio-browser.info); nomi e loghi appartengono ai rispettivi proprietari.
