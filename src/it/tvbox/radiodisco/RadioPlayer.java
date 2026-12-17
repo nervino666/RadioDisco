@@ -29,6 +29,9 @@ final class RadioPlayer {
 
     boolean isMuted() { return muted; }
 
+    /** Vero se è in corso la riproduzione di uno streaming AAC live (AdtsPlayer). */
+    boolean isAacStream() { return adts != null; }
+
     /** Muto della sola radio (non tocca il volume di sistema, che su alcuni box chiede il "Non disturbare"). */
     void setMuted(boolean m) {
         muted = m;

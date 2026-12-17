@@ -2,8 +2,8 @@
 # Uso:  powershell -ExecutionPolicy Bypass -File build.ps1
 $ErrorActionPreference = 'Stop'
 # Versione: aumentala a ogni modifica (versionCode sempre piu' alto).
-$versionCode = 173
-$versionName = '2.25'
+$versionCode = 174
+$versionName = '2.26'
 $root = $PSScriptRoot
 $sdk  = "$env:LOCALAPPDATA\Android\Sdk"
 $bt   = "$sdk\build-tools\35.0.0"

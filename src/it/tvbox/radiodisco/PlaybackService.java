@@ -37,7 +37,7 @@ public class PlaybackService extends Service implements RadioPlayer.Listener {
     private boolean hasAudioFocus = false;
 
     private final AudioManager.OnAudioFocusChangeListener focusListener = focus -> {
-        boolean isAac = player.adts != null;
+        boolean isAac = player.isAacStream();
         switch (focus) {
             case AudioManager.AUDIOFOCUS_LOSS:
                 // Permanent loss - stop playback
