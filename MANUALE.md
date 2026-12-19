@@ -194,6 +194,8 @@ Con il telecomando: **◀ ▶** cambi banda, **▲ ▼** alzi o abbassi il livel
 
 <img src="screenshots/impostazioni.png" width="220" alt="Impostazioni">
 
+Sul **box TV** le impostazioni sono una **griglia di riquadri** (icona, voce e valore attuale): muovi il cursore con le frecce e premi **OK**. Dopo una scelta il cursore resta sullo stesso riquadro. Sul **telefono** sono un elenco.
+
 | Icona | Voce | A cosa serve |
 |:---:|---|---|
 | ✨ | **Effetto** | Effetto luce a tempo di musica: VU meter, Fuoco, Onde, Pista da ballo, Laser, Fari, Specchio neon, Scintille, Onde d'urto, Plasma, Velocità luce, Oscilloscopio, Insegna DISCO, Scritta personalizzata, Ballerine. |
